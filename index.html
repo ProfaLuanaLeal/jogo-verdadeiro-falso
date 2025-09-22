@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo Verdadeiro ou Falso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Jogo Verdadeiro ou Falso</h1>
+            <div class="score-container">
+                <div class="score">
+                    <span>Pontuação: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="question-counter">
+                    <span>Pergunta: </span>
+                    <span id="current-question">1</span>
+                    <span> de </span>
+                    <span id="total-questions">10</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="game-area" id="game-area">
+                <div class="question-container">
+                    <h2 id="question-text">Carregando pergunta...</h2>
+                </div>
+                
+                <div class="buttons-container">
+                    <button id="true-btn" class="answer-btn true-btn">
+                        <span>✓</span>
+                        Verdadeiro
+                    </button>
+                    <button id="false-btn" class="answer-btn false-btn">
+                        <span>✗</span>
+                        Falso
+                    </button>
+                </div>
+                
+                <div class="feedback" id="feedback"></div>
+                
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+            </div>
+
+            <div class="game-over" id="game-over" style="display: none;">
+                <h2>Jogo Finalizado!</h2>
+                <div class="final-score">
+                    <p>Sua pontuação final:</p>
+                    <span id="final-score">0</span>
+                    <span> de </span>
+                    <span id="final-total">10</span>
+                </div>
+                <div class="performance-message" id="performance-message"></div>
+                <button id="restart-btn" class="restart-btn">Jogar Novamente</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Teste seus conhecimentos com este divertido jogo de verdadeiro ou falso!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
